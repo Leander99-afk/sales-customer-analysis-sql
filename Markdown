@@ -1,0 +1,27 @@
+## Project Structure
+
+sales-customer-analysis-sql
+│
+├── README.md
+├── sales_analysis.sql
+└── dataset_info.md
+
+## Skills Demonstrated
+
+- SQL Query Writing
+- Data Analysis
+- Data Cleaning
+- Revenue Analysis
+- Customer Segmentation
+- KPI Reporting
+- Business Intelligence
+- Window Functions
+- Subqueries
+- Aggregate Functions
+
+## Future Enhancements
+
+- Power BI Dashboard
+- Customer Retention Analysis
+- Customer Lifetime Value (CLV)
+- Automated Reporting
